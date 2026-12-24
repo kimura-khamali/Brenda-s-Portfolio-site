@@ -78,7 +78,7 @@ export function MinimalDesign() {
                 </div>
 
                 {group.key === 'data-seo' && (
-                  <div className="mb-10 bg-[var(--surface)] border border-[var(--border)] rounded-xl p-6 sm:p-8">
+                  <div className="mb-10 bg-[var(--tint)] border border-[var(--border)] rounded-xl p-6 sm:p-8">
                     <div className="max-w-2xl">
                       <p className="text-xs font-semibold text-[var(--accent-text)]">
                         What SEO does

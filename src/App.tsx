@@ -9,7 +9,7 @@ import { StyleSwitcher } from './components/StyleSwitcher';
 import { MinimalDesign } from './components/designs/MinimalDesign';
 
 export default function App() {
-  const [paletteId, setPaletteId] = useState<PaletteId>('classic-blue');
+  const [paletteId, setPaletteId] = useState<PaletteId>('lavender');
 
   const palette = useMemo(
     () => PALETTES.find((p) => p.id === paletteId) ?? PALETTES[0],
@@ -20,6 +20,8 @@ export default function App() {
     const root = document.documentElement;
     root.style.setProperty('--bg', palette.bg);
     root.style.setProperty('--surface', palette.surface);
+    root.style.setProperty('--tint', palette.tint);
+    root.style.setProperty('--soft-highlight', palette.softHighlight);
     root.style.setProperty('--ink', palette.ink);
     root.style.setProperty('--muted', palette.muted);
     root.style.setProperty('--accent', palette.accent);

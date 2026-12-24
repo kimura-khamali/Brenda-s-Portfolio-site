@@ -133,10 +133,10 @@ export function EditorialDesign() {
             <WebDesignGrid projects={webDesign} variant="editorial" />
           </div>
 
-          {/* Two-Column Spread: Data & SEO */}
+          {/* Two-Column Spread: Data, SEO & MEL */}
           <div className="pt-14">
             <h3 className="font-fraunces text-2xl sm:text-3xl font-semibold tracking-tight mb-8">
-              Data & SEO Case Studies
+              Data, SEO & MEL Case Studies
             </h3>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-12">
               {dataSeo.map((project) => (

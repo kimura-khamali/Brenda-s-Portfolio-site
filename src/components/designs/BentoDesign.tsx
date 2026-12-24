@@ -196,9 +196,11 @@ export function BentoDesign() {
           <WebDesignGrid projects={webDesign} variant="bento" />
         </div>
 
-        {/* Data & SEO Bento */}
+        {/* Data, SEO & MEL Bento */}
         <div className="mt-10">
-          <h3 className="text-lg font-bold tracking-tight mb-4">Data & SEO</h3>
+          <h3 className="text-lg font-bold tracking-tight mb-4">
+            Data, SEO & MEL
+          </h3>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             {dataSeo.map((project) => (
               <article

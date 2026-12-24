@@ -1,6 +1,7 @@
 export type DesignId = 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10;
 
 export type PaletteId =
+  | 'lavender'
   | 'classic-blue'
   | 'midnight-teal'
   | 'terracotta-warm'
@@ -22,6 +23,8 @@ export interface Palette {
   isDark: boolean;
   bg: string;
   surface: string;
+  tint: string;
+  softHighlight: string;
   ink: string;
   muted: string;
   accent: string;
@@ -76,11 +79,29 @@ export const DESIGNS: DesignMeta[] = [
 
 export const PALETTES: Palette[] = [
   {
+    id: 'lavender',
+    name: 'Lavender',
+    isDark: false,
+    bg: '#FAF8FF',
+    surface: '#FFFFFF',
+    tint: '#F1ECFB',
+    softHighlight: '#EDE7FB',
+    ink: '#1F1B2E',
+    muted: '#5B5470',
+    accent: '#7C3AED',
+    accentHover: '#6D28D9',
+    accentInk: '#FFFFFF',
+    accentText: '#6D28D9',
+    border: '#E4DDF5',
+  },
+  {
     id: 'classic-blue',
     name: 'Classic Blue',
     isDark: false,
     bg: '#FFFFFF',
     surface: '#F4F7FA',
+    tint: '#EEF3F8',
+    softHighlight: '#E6EFF7',
     ink: '#1A202C',
     muted: '#4A5568',
     accent: '#1772BD',
@@ -95,6 +116,8 @@ export const PALETTES: Palette[] = [
     isDark: true,
     bg: '#0D1117',
     surface: '#161B22',
+    tint: '#1C222B',
+    softHighlight: '#1F2933',
     ink: '#E6EDF3',
     muted: '#8B949E',
     accent: '#2DD4BF',
@@ -109,6 +132,8 @@ export const PALETTES: Palette[] = [
     isDark: false,
     bg: '#FFFBF5',
     surface: '#FFFFFF',
+    tint: '#FBF2E6',
+    softHighlight: '#F7E9D6',
     ink: '#18181B',
     muted: '#57534E',
     accent: '#EA580C',
@@ -123,6 +148,8 @@ export const PALETTES: Palette[] = [
     isDark: false,
     bg: '#F1F5F9',
     surface: '#FFFFFF',
+    tint: '#E8EDF5',
+    softHighlight: '#E0E7FF',
     ink: '#0F172A',
     muted: '#64748B',
     accent: '#4F46E5',
@@ -137,6 +164,8 @@ export const PALETTES: Palette[] = [
     isDark: false,
     bg: '#F7F4EC',
     surface: '#FFFFFF',
+    tint: '#EFEBE0',
+    softHighlight: '#E6EFE7',
     ink: '#1C1917',
     muted: '#57534E',
     accent: '#166534',
@@ -151,6 +180,8 @@ export const PALETTES: Palette[] = [
     isDark: false,
     bg: '#FFF7F9',
     surface: '#FFFFFF',
+    tint: '#FBEBF0',
+    softHighlight: '#F8DFE8',
     ink: '#1F1720',
     muted: '#6B5B66',
     accent: '#BE185D',
@@ -165,6 +196,8 @@ export const PALETTES: Palette[] = [
     isDark: true,
     bg: '#16233F',
     surface: '#1E2F52',
+    tint: '#24375F',
+    softHighlight: '#2A3F6A',
     ink: '#F1F5F9',
     muted: '#A9B4C8',
     accent: '#F5B301',
@@ -179,6 +212,8 @@ export const PALETTES: Palette[] = [
     isDark: false,
     bg: '#FAFAFA',
     surface: '#FFFFFF',
+    tint: '#F2F2F2',
+    softHighlight: '#ECF5DC',
     ink: '#111111',
     muted: '#555555',
     accent: '#65A30D',
@@ -192,14 +227,14 @@ export const PALETTES: Palette[] = [
 export const PROFILE = {
   fullName: 'Brenda Khamali Kimura',
   shortName: 'Brenda Khamali',
-  role: 'Fullstack Developer',
+  role: 'Fullstack Developer · Web Design · SEO & Data',
   location: 'Kenya',
   photo: '/profile.png',
   photoAlt: 'Portrait photograph of Brenda Khamali Kimura',
   introVideo: '/intro-video.mp4',
   introVideoLabel: 'Introduction video of Brenda Khamali Kimura',
   intro:
-    'I am a fullstack developer based in Kenya building web applications with React, Next.js, Python, and REST APIs. I also build Squarespace client sites and handle SEO and data tracking for teams and small businesses.',
+    "I'm a fullstack developer in Kenya who builds websites and web apps, designs them to look good, and uses SEO and data to show they work. I work with React, Next.js, Python and Squarespace, and I bring monitoring and evaluation (MEL) experience from nonprofit work. I help schools, nonprofits and small businesses get online and see their results. I'm always growing, I keep shipping, and I'm open to roles where I can keep growing.",
   cvUrl: '/Brenda-Khamali-CV.pdf',
   cvFileName: 'Brenda-Khamali-CV.pdf',
   githubUrl: 'https://github.com/kimura-khamali',
@@ -269,6 +304,17 @@ export const PROJECT_GROUPS: ProjectGroup[] = [
         image: null,
         imageAlt: 'CBC Lesson Planner project placeholder',
         liveUrl: 'https://cbc-lesson-planner.ai.studio',
+      },
+      {
+        id: 'tech-lead',
+        group: 'software',
+        title: 'Tech Lead',
+        description: 'Next.js technology company landing page.',
+        stack: ['Next.js'],
+        image: null,
+        imageAlt: 'Tech Lead project placeholder',
+        liveUrl: 'https://tech-lead-lr7t.vercel.app',
+        codeUrl: 'https://github.com/kimura-khamali/Tech-lead',
       },
     ],
   },
@@ -363,9 +409,9 @@ export const PROJECT_GROUPS: ProjectGroup[] = [
   },
   {
     key: 'data-seo',
-    title: 'Data & SEO',
+    title: 'Data, SEO & MEL',
     subtitle:
-      'Search visibility, analytics, structured tracking, and coordination systems.',
+      'Search visibility, analytics, structured tracking, MEL support, and coordination systems.',
     projects: [
       {
         id: 'glad-ai-literacy',
@@ -397,6 +443,17 @@ export const PROJECT_GROUPS: ProjectGroup[] = [
           { value: '8', label: 'Mentors' },
           { value: '20', label: 'Mentees' },
         ],
+      },
+      {
+        id: 'shofco-mel',
+        group: 'data-seo',
+        title: 'Strategy and MEL Support, SHOFCO',
+        description:
+          'Tracked youth enrolment data against an annual target, followed participants through employability courses and SACCO loans, joined MEL team sessions, supported platform adoption, customer data management, reporting and feedback analysis.',
+        stack: [],
+        label: 'Case study',
+        image: null,
+        imageAlt: 'Strategy and MEL Support, SHOFCO case study placeholder',
       },
     ],
   },
